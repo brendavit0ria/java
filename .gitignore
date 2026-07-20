@@ -1,0 +1,7 @@
+# Configurações locais do IntelliJ
+.idea/
+*.iml
+
+# Arquivos compilados (bytecode)
+out/
+*.class

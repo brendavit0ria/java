@@ -8,7 +8,7 @@
 - **JVM (Java Virtual Machine)**: A JVM é o ambiente de execução responsável por interpretar e executar o bytecode gerado pelo java.
 
   ### fluxo de execução
-    <p align="center">
+    <p>
       <img src="img.png" width="400">
     </p>
 
@@ -19,6 +19,13 @@
 - independente da plataforma - por ser uma linguagem portátil, nosso código pode ser executado em diferentes sistemas operacionais e em diferentes arquiteturas de computadores
 
 ## JVM, JDK e JRE
-  <p align="center">
+  <p>
     <img src="img_1.png" width="400">
   </p>
+
+## compilação vs interpretação
+
+- compilação: um programa chamado compilador pega o seu código inteiro, de uma vez, e o traduz para código de máquina antes de executar.
+- interpretação: um programa chamado interpretador lê o seu código e o executa na hora, linha por linha. 
+
+####  java é considerado uma linguagem híbrida porque o código-fonte passa por um processo de compilação e, em seguida, é interpretado e compilado em tempo de execução pela JVM.

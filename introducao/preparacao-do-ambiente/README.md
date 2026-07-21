@@ -8,5 +8,17 @@
 - **JVM (Java Virtual Machine)**: A JVM é o ambiente de execução responsável por interpretar e executar o bytecode gerado pelo java.
 
   ### fluxo de execução
-    ![img.png](img.png)
+    <p align="center">
+      <img src="img.png" width="400">
+    </p>
 
+### a base da linguagem java
+
+- POO (orientação a objetos)
+- fortemente tipada - é necessário definir explicitamente o tipo da variável
+- independente da plataforma - por ser uma linguagem portátil, nosso código pode ser executado em diferentes sistemas operacionais e em diferentes arquiteturas de computadores
+
+## JVM, JDK e JRE
+  <p align="center">
+    <img src="img_1.png" width="400">
+  </p>

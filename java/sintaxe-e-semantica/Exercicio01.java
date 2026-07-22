@@ -12,7 +12,7 @@
             System.out.println("Saldo apos sacar: " + novoSaldo);
         }
         public void imprimirSaldo() {
-            // enxerga saldo porque e campo da classe
+            // disponivel em toda classe
             System.out.println(saldo);
         }
 

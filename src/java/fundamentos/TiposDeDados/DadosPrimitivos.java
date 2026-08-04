@@ -1,5 +1,8 @@
+//  é uma ferramenta usada para agrupar classes, interfaces e outros elementos relacionados, funcionando como uma pasta no computador
+// package é usado para organizar um conjunto de interfaces e classes relacionadas
 package fundamentos.TiposDeDados;
 
+// boilerplate é o código-padrão que se repete sempre igual e que você escreve por obrigação, não porque ele resolve o problema em si
 public class DadosPrimitivos {
     public static void main(String[] args) {
         /*
